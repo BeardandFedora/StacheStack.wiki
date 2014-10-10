@@ -8,6 +8,9 @@
 
 `StacheStack is first and foremost a comprehensive web content platform which allows us to build sub-themes, or stacks, based on the current or changing brand requirements. This is different from a theme, where only the current brand guidelines and requirements can be made whereas a stack allows many changes to occur`
 
+* [User Guide](User-Guide)
+* [Developer Guide](https://beardandfedora.github.io/StacheStack)
+
 ## StacheStack is built on:
 
 * Roots - https://github.com/roots/roots
