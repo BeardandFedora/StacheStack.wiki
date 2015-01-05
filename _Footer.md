@@ -1,0 +1,1 @@
+Copyleft Beard & Fedora
